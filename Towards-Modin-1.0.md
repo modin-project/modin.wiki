@@ -1,0 +1,1 @@
+This page contains the details of the criteria by which we will decide and declare that Modin is stable enough for a 1.0 release. 
