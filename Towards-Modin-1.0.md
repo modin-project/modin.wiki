@@ -1,5 +1,5 @@
 This page contains the details of the criteria by which we will decide and declare that Modin is stable enough for a 1.0 release. 
-
+# Feature requirements
 * Backend agnostic Execution API
   * Supported on the backends: Ray, Dask, Python Multiprocessing
 * Data-manipulation front-end API for DSLs
@@ -9,4 +9,9 @@ This page contains the details of the criteria by which we will decide and decla
 * Data partitioning and placement API
 * Fault tolerance and error handling
   * Logging
-  * Fault tolerance for node or worker failures
+  * Fault tolerance for a node or worker failures
+
+# Non-functional requirements
+* Microbenchmarks, end-to-end benchmarks, and dashboard
+* Full documentation both for programmers and users
+* Code complying to the adopted style-guide and docstring format
