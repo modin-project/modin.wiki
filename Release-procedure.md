@@ -4,7 +4,7 @@ This should eventually be migrated here from https://github.com/modin-project/mo
 
 # Versioning scheme
 
-Starting from 0.11 onward, Modin will follow [semantic versioning](https://semver.org/) ("semver" for short) with an exception: our MAJOR part is going to stay zero for quite a while. This is circumvented a bit by the fact that most user-facing API is mimicking pandas, which already follows similar versioning scheme, and hence is not changed drastically. We try to keep user-facing API changes in `experimental` part of Modin for now.
+Starting from 0.11 onward, Modin will follow [semantic versioning](https://semver.org/) ("semver" for short) with an exception: our MAJOR part is going to stay zero until we meet the [criteria for a stable Modin release](https://github.com/modin-project/modin/wiki/Towards-Modin-1.0). This is circumvented a bit by the fact that most user-facing API is mimicking pandas, which already follows similar versioning scheme, and hence is not changed drastically. We try to keep user-facing API changes in `experimental` part of Modin for now.
 
 That said, our version of semver should be expressed like this (with a version being `MAJOR.MINOR.REVISION`, where `MAJOR == 0` for now):
 * when we make a bugfix, it's released in next `REVISION` or `MINOR` bump, whichever comes first;
