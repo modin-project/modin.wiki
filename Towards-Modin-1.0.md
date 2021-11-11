@@ -11,6 +11,10 @@ This page contains the details of the criteria by which we will decide and decla
   * Logging
   * Fault tolerance for a node or worker failures
 
+# Performance
+* Reasonable performance on common operators
+* Not slower than pandas on medium dataset sizes (500MB)
+
 # Non-functional requirements
 * Microbenchmarks, end-to-end benchmarks, and dashboard
 * Full documentation both for programmers and users
