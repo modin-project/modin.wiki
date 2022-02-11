@@ -13,8 +13,9 @@ This page contains the details of the criteria by which we will decide and decla
   * Logging
   * Fault tolerance for a node or worker failures
 
-# Performance
+# Performance and Scale
 * Reasonable performance on common operators
+* Pandas operators on 10's of TB
 * Not slower than pandas on medium dataset sizes (500MB)
 
 # Non-functional requirements
