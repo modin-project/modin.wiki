@@ -19,3 +19,4 @@ This page contains the details of the criteria by which we will decide and decla
 * Microbenchmarks, end-to-end benchmarks, and dashboard
 * Full documentation both for programmers and users
 * Code complying to the adopted style-guide and docstring format
+* Dataframe exchange protocol
