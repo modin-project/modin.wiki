@@ -5,6 +5,7 @@ This page contains the details of the criteria by which we will decide and decla
 * Data-manipulation front-end API for DSLs
   * Supported on the DSLs: pandas, SQL
   * (mostly) full pandas API support
+  * Multiple pandas versions (Python 3.6, Python 3.7, Python 3.8+)
 * ~Dataframe algebra translation layer~
 * Query execution both in eager and lazy modes 
 * Data partitioning and placement API
