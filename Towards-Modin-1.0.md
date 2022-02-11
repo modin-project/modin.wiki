@@ -8,6 +8,7 @@ This page contains the details of the criteria by which we will decide and decla
 * ~Dataframe algebra translation layer~
 * Query execution both in eager and lazy modes 
 * Data partitioning and placement API
+  * Partition protocol, high level API for partitioning and placement
 * Fault tolerance and error handling
   * Logging
   * Fault tolerance for a node or worker failures
