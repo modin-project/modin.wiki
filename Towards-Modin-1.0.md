@@ -1,26 +1,16 @@
-This page contains the details of the criteria by which we will decide and declare that Modin is stable enough for a 1.0 release. 
-# Feature requirements
-* Backend agnostic Execution API
-  * Supported on the backends: Ray, Dask, Python Multiprocessing
-* Data-manipulation front-end API for DSLs
-  * Supported on the DSLs: pandas, SQL
-  * (mostly) full pandas API support
-  * Multiple pandas versions (Python 3.6, Python 3.7, Python 3.8+)
-* ~Dataframe algebra translation layer~
-* Query execution both in eager and lazy modes 
-* Data partitioning and placement API
-  * Partition protocol, high level API for partitioning and placement
-* Fault tolerance and error handling
-  * Logging
-  * Fault tolerance for a node or worker failures
+This page contains the details of the criteria by which we will decide and declare that Modin is stable enough for a 1.0 release. Updated 03/04/2024. The timelines here are rough outlines and should not be taken as commitments.
 
-# Performance and Scale
-* Reasonable performance on common operators
-* Pandas operators on 10's of TB
-* Not slower than pandas on medium dataset sizes (500MB)
-
-# Non-functional requirements
-* Microbenchmarks, end-to-end benchmarks, and dashboard
-* Full documentation both for programmers and users
-* Code complying to the adopted style-guide and docstring format
-* Dataframe exchange protocol
+* Efficiently handle small dataframes. -> Q2
+* Lazy and eager mode with a switch. -> Q1-Q2
+* Lazy error checking (in kernels). -> Q3
+* Dynamic partitioning to efficiently handle operations. -> Q2
+* Get rid of redundant warnings to match pandas behavior as much as possible. -> Q2
+* Logging. -> Q2
+* Get rid of useless empty partitions as much as possible. -> Q3
+* Better support for IO methods. -> Q3
+* Comprehensive testing. -> Q3
+* Remove defaulting to pandas from API layer -> Q2
+* Stable query compiler interface - make it public and dependable -> Q2
+  * Follow semver for updates to query compiler
+* Multiple pandas versions -> Q3-Q4
+* Extension API and Documentation Extension API -> Q2
