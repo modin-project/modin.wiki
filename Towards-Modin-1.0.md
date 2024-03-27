@@ -13,4 +13,4 @@ This page contains the details of the criteria by which we will decide and decla
 * Stable query compiler interface - make it public and dependable -> Q2
   * Follow semver for updates to query compiler
 * Multiple pandas versions -> Q3-Q4
-* Extension API and Documentation Extension API -> Q2
+* ~Extension API and Documentation Extension API -> Q2~
