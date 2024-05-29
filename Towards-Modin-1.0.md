@@ -5,7 +5,7 @@ This page contains the details of the criteria by which we will decide and decla
 * Lazy error checking (in kernels). -> Q3
 * Dynamic partitioning to efficiently handle operations. -> Q2
 * Get rid of redundant warnings to match pandas behavior as much as possible. -> Q2
-* Logging. -> Q2
+* ~Logging. -> Q2~
 * Get rid of useless empty partitions as much as possible. -> Q3
 * Better support for IO methods. -> Q3
 * Comprehensive testing. -> Q3
