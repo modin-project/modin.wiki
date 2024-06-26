@@ -1,6 +1,6 @@
 # How to make a new release
 
-This should eventually be migrated here from https://github.com/modin-project/modin/blob/master/docs/release-procedure.md
+This should eventually be migrated here from https://github.com/modin-project/modin/blob/main/docs/release-procedure.md
 
 # Versioning scheme
 
